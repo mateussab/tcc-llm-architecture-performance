@@ -34,3 +34,8 @@ performance-tests/results/**/*.tmp
 
 # Lock do runner experimental
 performance-tests/results/.experiment-runner.lock/
+
+# Arquivos gerados pelos experimentos
+performance-tests/results/**/*.png
+performance-tests/results/**/*.svg
+performance-tests/results/**/compose-config.yml
